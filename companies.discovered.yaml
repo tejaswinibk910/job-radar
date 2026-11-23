@@ -66,7 +66,6 @@ ashby:
 - capy
 - carbon-robotics
 - cardboard
-- caribou
 - casca
 - casco
 - castle
@@ -95,6 +94,7 @@ ashby:
 - conveo
 - cosine
 - credal
+- crowdvolt
 - crusoe
 - ctgt
 - cursor
@@ -112,6 +112,7 @@ ashby:
 - ditto
 - dodo
 - domu
+- double
 - ello
 - eloquentai
 - elyos
@@ -149,6 +150,7 @@ ashby:
 - greenboard
 - greptile
 - halluminate
+- harbor
 - harperinsure
 - healthtech-1
 - hedge
@@ -174,6 +176,7 @@ ashby:
 - kastle
 - kingdom
 - kivo-health
+- klarify
 - knowtex
 - lambda
 - lance
@@ -194,7 +197,6 @@ ashby:
 - mach9
 - machina-labs
 - magic
-- magicpatterns
 - mangodesk
 - marble
 - mem0
@@ -206,7 +208,6 @@ ashby:
 - mintlify
 - misolabs
 - morpho
-- moss
 - mutiny
 - nango
 - nash
@@ -259,7 +260,6 @@ ashby:
 - reach
 - reacher
 - ready
-- realitydefender
 - recall
 - reducto
 - reform
@@ -308,7 +308,6 @@ ashby:
 - spruceid
 - spur
 - stepful
-- stilta
 - stream
 - svix
 - sweep
@@ -354,6 +353,7 @@ ashby:
 - wayve
 - weave
 - weaviate
+- weekend
 - wonderly
 - worldlabs
 - writer
@@ -379,6 +379,7 @@ greenhouse:
 - block
 - burnt
 - butterflynetwork
+- capellaspace
 - checkr
 - clara
 - coast
@@ -434,6 +435,7 @@ greenhouse:
 - pathai
 - pathrobotics
 - pelago
+- picnicai
 - planetlabs
 - porter
 - postscript
@@ -458,6 +460,7 @@ greenhouse:
 - togetherai
 - torcrobotics
 - towerresearchcapital
+- treasuryprime
 - verkada
 - voxel51
 - xendit
@@ -483,6 +486,7 @@ lever:
 - netomi
 - newton
 - people-ai
+- postera
 - prosper
 - quartzy
 - sapling
@@ -499,7 +503,6 @@ smartrecruiters:
 - canva
 - nearmap
 - palantir
-- picnic
 - servicenow
 - uber
 - yassir
