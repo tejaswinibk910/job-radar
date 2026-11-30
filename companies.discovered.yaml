@@ -91,8 +91,10 @@ ashby:
 - concourse
 - conduit
 - confido
+- context
 - conveo
 - cosine
+- craniometrix
 - credal
 - crowdvolt
 - crusoe
@@ -111,7 +113,6 @@ ashby:
 - dispatch
 - ditto
 - dodo
-- domu
 - double
 - ello
 - eloquentai
@@ -176,7 +177,6 @@ ashby:
 - kastle
 - kingdom
 - kivo-health
-- klarify
 - knowtex
 - lambda
 - lance
@@ -229,6 +229,7 @@ ashby:
 - paradigm
 - parallel
 - parameter
+- pasito
 - pax-historia
 - permitflow
 - pharos
@@ -250,6 +251,7 @@ ashby:
 - prelim
 - probablygenetic
 - promise
+- provision
 - pylon
 - quicknode
 - quindar
@@ -267,10 +269,12 @@ ashby:
 - relace
 - reliable-robotics
 - relling
+- render
 - replo
 - rescale
 - retell-ai
 - revenuecat
+- revion
 - reviserobotics
 - rivet
 - rivia
@@ -349,7 +353,6 @@ ashby:
 - vitalize
 - voize
 - vooma
-- vorticity
 - wayve
 - weave
 - weaviate
@@ -437,7 +440,6 @@ greenhouse:
 - pelago
 - picnicai
 - planetlabs
-- porter
 - postscript
 - preload
 - prodigal
@@ -464,8 +466,6 @@ greenhouse:
 - verkada
 - voxel51
 - xendit
-- yuma
-- zestyai
 lever:
 - Cofactr
 - Farcast
@@ -486,6 +486,7 @@ lever:
 - netomi
 - newton
 - people-ai
+- porter
 - postera
 - prosper
 - quartzy
@@ -493,7 +494,6 @@ lever:
 - skyways
 - text
 - thunkable
-- twodots
 - unusual
 - vergesense
 - voltalabs
@@ -505,4 +505,5 @@ smartrecruiters:
 - palantir
 - servicenow
 - uber
+- vouch
 - yassir
