@@ -14,7 +14,7 @@ ashby:
 - agentmail
 - aios
 - aiprise
-- airgoods
+- amboras
 - ambral
 - amplitude
 - andromedasurgical
@@ -94,12 +94,12 @@ ashby:
 - context
 - conveo
 - cosine
+- cosmic-robotics
 - craniometrix
 - credal
 - crowdvolt
 - crusoe
 - ctgt
-- cursor
 - d-Matrix
 - datafold
 - dataleap
@@ -123,7 +123,6 @@ ashby:
 - etched
 - event-horizon-labs
 - eventual
-- fernstone
 - fieldguide
 - finni-health
 - finny
@@ -139,6 +138,7 @@ ashby:
 - fortuna-health
 - fours
 - freshpaint
+- frontier
 - furtherai
 - garage
 - gecko-robotics
@@ -151,7 +151,6 @@ ashby:
 - greenboard
 - greptile
 - halluminate
-- harbor
 - harperinsure
 - healthtech-1
 - hedge
@@ -199,7 +198,7 @@ ashby:
 - magic
 - mangodesk
 - marble
-- mem0
+- mednet
 - mercura
 - metal
 - meticulous
@@ -227,6 +226,7 @@ ashby:
 - overview
 - owkin
 - paradigm
+- paragon
 - parallel
 - parameter
 - pasito
@@ -248,9 +248,11 @@ ashby:
 - popl
 - posh
 - posthog
+- praxisrobotics
 - prelim
 - probablygenetic
 - promise
+- prosper
 - provision
 - pylon
 - quicknode
@@ -281,7 +283,6 @@ ashby:
 - roboflow
 - rollstack
 - runtrellis
-- ryvn
 - safetykit
 - salespatriot
 - salient
@@ -313,6 +314,7 @@ ashby:
 - spur
 - stepful
 - stream
+- substrate
 - svix
 - sweep
 - sweetspot
@@ -333,7 +335,6 @@ ashby:
 - topline-pro
 - triomics
 - trm-labs
-- trychroma
 - tsenta
 - tuesday-labs
 - turion-space
@@ -374,7 +375,6 @@ greenhouse:
 - archer
 - assemblyai
 - astranis
-- axle
 - beam
 - billiontoone
 - bitmovin
@@ -384,11 +384,9 @@ greenhouse:
 - butterflynetwork
 - capellaspace
 - checkr
-- clara
 - coast
 - coreweave
 - descript
-- diligent
 - dots
 - faire
 - figureai
@@ -402,11 +400,9 @@ greenhouse:
 - gomotive
 - guild
 - hackerrank
-- haven
 - hazel
 - hive
 - hover
-- icarus
 - imbue
 - imc
 - imt
@@ -415,11 +411,9 @@ greenhouse:
 - isomorphiclabs
 - janestreet
 - jumptrading
-- juno
 - kodiak
 - labelbox
 - lightmatter
-- limrun
 - locusrobotics
 - lucidmotors
 - maymobility
@@ -428,7 +422,9 @@ greenhouse:
 - momentic
 - motional
 - muonspace
+- nearmap
 - netradyne
+- newton
 - nimblerobotics
 - novacredit
 - ophelia
@@ -440,6 +436,7 @@ greenhouse:
 - pelago
 - picnicai
 - planetlabs
+- porter
 - postscript
 - preload
 - prodigal
@@ -448,7 +445,6 @@ greenhouse:
 - qventus
 - ramp
 - recursionpharmaceuticals
-- reflex
 - sambanovasystems
 - samsungsemiconductor
 - sendbird
@@ -459,12 +455,14 @@ greenhouse:
 - swayable
 - tempo
 - tenstorrent
+- tinfoil
 - togetherai
 - torcrobotics
 - towerresearchcapital
 - treasuryprime
 - verkada
 - voxel51
+- whitespace
 - xendit
 lever:
 - Cofactr
@@ -484,26 +482,19 @@ lever:
 - multiplylabs
 - mytos
 - netomi
-- newton
 - people-ai
-- porter
 - postera
-- prosper
 - quartzy
 - sapling
 - skyways
 - text
 - thunkable
 - unusual
-- vergesense
 - voltalabs
 - waabi
 smartrecruiters:
 - alemhealth
 - canva
-- nearmap
 - palantir
-- servicenow
-- uber
 - vouch
 - yassir
